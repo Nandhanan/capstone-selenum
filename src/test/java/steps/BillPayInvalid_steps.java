@@ -55,14 +55,14 @@ public class BillPayInvalid_steps extends externReport{
 			Screenshot img= new Screenshot();
 			img.takeScreenshot(driver);
 			test.log(LogStatus.FAIL, "Billpay is fail");
-			Allure.step("Valid Login Passed");
+			Allure.step("Valid Passed");
 			
 				
 		}
 		catch(Exception x) {
 			
 			test.log(LogStatus.PASS, "Billpay is pass");
-	        Allure.addAttachment("Valid Login Failed", x.getMessage());
+	        Allure.addAttachment("Valid Failed", x.getMessage());
 		}
 		 
 		extent.endTest(test);

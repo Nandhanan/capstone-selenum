@@ -45,7 +45,7 @@ public class registerN_steps extends login_page{
 			System.out.println(ch.toString());
 			System.out.println("completed");
 			test.log(LogStatus.PASS, "Billpay is pass");	
-			Allure.step("Valid Login Passed");
+			Allure.step("Valid Passed");
 		}
 		catch(Exception x) {
 			
@@ -53,7 +53,7 @@ public class registerN_steps extends login_page{
 			Screenshot img= new Screenshot();
 			img.takeScreenshot(driver);
 			test.log(LogStatus.FAIL, "Billpay is fail");
-			 Allure.addAttachment("Valid Login Failed", x.getMessage());
+			 Allure.addAttachment("Valid Failed", x.getMessage());
 	
 		}
 		

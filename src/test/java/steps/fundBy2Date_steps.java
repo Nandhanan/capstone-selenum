@@ -43,7 +43,7 @@ public class fundBy2Date_steps extends externReport{
 			driver.findElement(By.xpath("//*[contains(text(), 'Transaction Results')]"));
 			System.out.println("completed");
 			test.log(LogStatus.PASS, "Billpay is pass");
-			Allure.step("Valid Login Passed");
+			Allure.step("Valid Passed");
 		}
 		catch(Exception x) {
 			
@@ -51,7 +51,7 @@ public class fundBy2Date_steps extends externReport{
 			Screenshot img= new Screenshot();
 			img.takeScreenshot(driver);
 			test.log(LogStatus.FAIL, "Billpay is fail");
-			 Allure.addAttachment("Valid Login Failed", x.getMessage());
+			 Allure.addAttachment("Valid Failed", x.getMessage());
 	
 		}
 		driver.quit();
