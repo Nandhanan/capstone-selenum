@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="9" passed="9" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-29T15:18:59 IST" name="Suite" finished-at="2025-11-29T15:20:45 IST" duration-ms="105895">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:testrunner@8317c52]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:testrunner2@6a370f4]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:testrunner3@140c9f39]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:testrunner4@61386958]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:testrunner5@3a6bb9bf]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2025-11-29T15:18:59 IST" name="Test" finished-at="2025-11-29T15:19:25 IST" duration-ms="26641">
+      <class name="testrunner">
+        <test-method is-config="true" signature="setUpClass()[pri:0, instance:testrunner@8317c52]" started-at="2025-11-29T15:18:59 IST" name="setUpClass" finished-at="2025-11-29T15:18:59 IST" duration-ms="464" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:testrunner@8317c52]" started-at="2025-11-29T15:18:59 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-11-29T15:19:11 IST" duration-ms="11709" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["register with valid information"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Optional[Registration]"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:testrunner@8317c52]" started-at="2025-11-29T15:19:11 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-11-29T15:19:25 IST" duration-ms="14380" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["register with exist information"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Optional[Registration]"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:testrunner@8317c52]" started-at="2025-11-29T15:19:25 IST" name="tearDownClass" finished-at="2025-11-29T15:19:25 IST" duration-ms="51" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- testrunner -->
+    </test> <!-- Test -->
+    <test started-at="2025-11-29T15:19:25 IST" name="Test2" finished-at="2025-11-29T15:19:33 IST" duration-ms="7604">
+      <class name="testrunner2">
+        <test-method is-config="true" signature="setUpClass()[pri:0, instance:testrunner2@6a370f4]" started-at="2025-11-29T15:19:25 IST" name="setUpClass" finished-at="2025-11-29T15:19:25 IST" duration-ms="19" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:testrunner2@6a370f4]" started-at="2025-11-29T15:19:25 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-11-29T15:19:33 IST" duration-ms="7566" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["veryfy the no of links in the page"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Optional[home page]"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:testrunner2@6a370f4]" started-at="2025-11-29T15:19:33 IST" name="tearDownClass" finished-at="2025-11-29T15:19:33 IST" duration-ms="17" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- testrunner2 -->
+    </test> <!-- Test2 -->
+    <test started-at="2025-11-29T15:19:33 IST" name="Test3" finished-at="2025-11-29T15:20:01 IST" duration-ms="28080">
+      <class name="testrunner3">
+        <test-method is-config="true" signature="setUpClass()[pri:0, instance:testrunner3@140c9f39]" started-at="2025-11-29T15:19:33 IST" name="setUpClass" finished-at="2025-11-29T15:19:33 IST" duration-ms="19" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:testrunner3@140c9f39]" started-at="2025-11-29T15:19:33 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-11-29T15:19:44 IST" duration-ms="10987" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["pay with valid AC/NO"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Optional[Billpay]"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:testrunner3@140c9f39]" started-at="2025-11-29T15:19:44 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-11-29T15:20:01 IST" duration-ms="17044" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["register with invalid information"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Optional[Billpay]"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:testrunner3@140c9f39]" started-at="2025-11-29T15:20:01 IST" name="tearDownClass" finished-at="2025-11-29T15:20:01 IST" duration-ms="22" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- testrunner3 -->
+    </test> <!-- Test3 -->
+    <test started-at="2025-11-29T15:20:01 IST" name="Test4" finished-at="2025-11-29T15:20:33 IST" duration-ms="32255">
+      <class name="testrunner4">
+        <test-method is-config="true" signature="setUpClass()[pri:0, instance:testrunner4@61386958]" started-at="2025-11-29T15:20:01 IST" name="setUpClass" finished-at="2025-11-29T15:20:01 IST" duration-ms="19" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:testrunner4@61386958]" started-at="2025-11-29T15:20:01 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-11-29T15:20:12 IST" duration-ms="11252" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["display the fundtransaction by date"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Optional[fund transaction]"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:testrunner4@61386958]" started-at="2025-11-29T15:20:12 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-11-29T15:20:24 IST" duration-ms="11313" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["display the fundtransaction by between two date"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Optional[fund transaction]"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:testrunner4@61386958]" started-at="2025-11-29T15:20:24 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-11-29T15:20:33 IST" duration-ms="9639" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["display the fundtransaction by amount"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Optional[fund transaction]"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:testrunner4@61386958]" started-at="2025-11-29T15:20:33 IST" name="tearDownClass" finished-at="2025-11-29T15:20:33 IST" duration-ms="19" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- testrunner4 -->
+    </test> <!-- Test4 -->
+    <test started-at="2025-11-29T15:20:33 IST" name="Test5" finished-at="2025-11-29T15:20:45 IST" duration-ms="11217">
+      <class name="testrunner5">
+        <test-method is-config="true" signature="setUpClass()[pri:0, instance:testrunner5@3a6bb9bf]" started-at="2025-11-29T15:20:33 IST" name="setUpClass" finished-at="2025-11-29T15:20:33 IST" duration-ms="17" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:testrunner5@3a6bb9bf]" started-at="2025-11-29T15:20:33 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-11-29T15:20:45 IST" duration-ms="11178" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["update the contact"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Optional[contact update]"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:testrunner5@3a6bb9bf]" started-at="2025-11-29T15:20:45 IST" name="tearDownClass" finished-at="2025-11-29T15:20:45 IST" duration-ms="18" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- testrunner5 -->
+    </test> <!-- Test5 -->
+    <test started-at="2025-11-29T15:20:45 IST" name="Test6" finished-at="2025-11-29T15:20:45 IST" duration-ms="0">
+      <class name="utility.externReport">
+        <test-method is-config="true" signature="beforeSuite()[pri:0, instance:utility.externReport@2e55dd0c]" started-at="2025-11-29T15:18:59 IST" name="beforeSuite" finished-at="2025-11-29T15:18:59 IST" duration-ms="141" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeSuite -->
+        <test-method is-config="true" signature="afterSuite()[pri:0, instance:utility.externReport@2e55dd0c]" started-at="2025-11-29T15:20:45 IST" name="afterSuite" finished-at="2025-11-29T15:20:45 IST" duration-ms="62" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterSuite -->
+      </class> <!-- utility.externReport -->
+    </test> <!-- Test6 -->
+  </suite> <!-- Suite -->
+</testng-results>

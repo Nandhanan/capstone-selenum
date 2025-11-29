@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite parallel="false" name="Suite">
+  <test name="Test">
+    <classes>
+      <class name="testrunner"/>
+    </classes>
+  </test> <!-- Test -->
+  
+  <test name="Test2">
+    <classes>
+      <class name="testrunner2"/>
+    </classes>
+  </test> 
+  
+  <test name="Test3">
+    <classes>
+      <class name="testrunner3"/>
+    </classes>
+  </test> 
+  
+  <test name="Test4">
+    <classes>
+      <class name="testrunner4"/>
+    </classes>
+  </test> 
+  
+  <test name="Test5">
+    <classes>
+      <class name="testrunner5"/>
+    </classes>
+  </test> 
+
+<test name="Test6">
+    <classes>
+      <class name="utility.externReport"/>
+    </classes>
+  </test>
+
+ <!--   <test name="Capstone Tests">
+    <packages>
+      <package name="steps"/>
+      <package name="utility"/>
+    </packages>
+  </test>-->
+  
+  
+
+</suite> 
